@@ -1,0 +1,5 @@
+# Ignore env files in both frontend and server
+frontend/.env
+server/.env
+server/node_modules/
+frontend/node_modules/
